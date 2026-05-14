@@ -1,0 +1,13 @@
+# 模型权重
+*.pth
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# MARL checkpoints
+duoshijiao_code/marl/marl_checkpoints/
