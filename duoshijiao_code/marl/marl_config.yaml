@@ -1,0 +1,22 @@
+# 实验基本信息
+project_name: "MARL-AVSF-SUES200"
+experiment_name: "qmix_3_agents_active_selection"
+
+# 环境配置
+n_agents: 3             # 部署的智能体数量（挑选图片的张数）
+n_actions: 50           # 动作空间：50个候选视角索引
+state_shape: 512        # 卫星图特征维度
+obs_shape: 512          # 智能体观测维度（当前融合特征）
+
+# RL 超参数
+rnn_hidden_dim: 64      # 智能体网络隐藏层维度
+mixing_embed_dim: 32    # QMIX 混合网络维度
+lr: 0.0005              # 学习率
+gamma: 0.99             # 折扣因子
+batch_size: 64          # 场景 Batch Size
+buffer_size: 5000       # 经验回放池大小
+target_update_interval: 200 # 目标网络更新频率
+
+# 路径设置
+feature_path: "/data/CxW/SUES-200-Features/vit_features.pth" # 预提取的离线特征
+save_dir: "./marl_checkpoints"

@@ -1,0 +1,15 @@
+project_name: "SUES-200-CrossView-NPU"
+experiment_name: "vit_baseline_npu_ddp"
+data_root: "/data/CxW/SUES-200-512x512"
+height: "all" 
+backbone: "vit_base_patch16_224" 
+pretrained_path: "./model.safetensors"
+embed_dim: 512
+num_classes: 120 
+batch_size: 64 
+num_workers: 8
+epochs: 100
+learning_rate: 0.001
+momentum: 0.9
+weight_decay: 1e-4
+save_dir: "./checkpoints"
